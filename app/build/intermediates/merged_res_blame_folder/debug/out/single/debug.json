@@ -1,0 +1,58 @@
+[
+    {
+        "merged": "C:\\Users\\CV computer\\.gradle\\daemon\\8.7\\com.example.saveher.app-merged_res-5:\\drawable_bg_input_field.xml.flat",
+        "source": "C:\\Users\\CV computer\\.gradle\\daemon\\8.7\\com.example.saveher.app-main-7:\\drawable\\bg_input_field.xml"
+    },
+    {
+        "merged": "C:\\Users\\CV computer\\.gradle\\daemon\\8.7\\com.example.saveher.app-merged_res-5:\\drawable_logo.xml.flat",
+        "source": "C:\\Users\\CV computer\\.gradle\\daemon\\8.7\\com.example.saveher.app-main-7:\\drawable\\logo.xml"
+    },
+    {
+        "merged": "C:\\Users\\CV computer\\.gradle\\daemon\\8.7\\com.example.saveher.app-merged_res-5:\\layout_activity_add_contact.xml.flat",
+        "source": "C:\\Users\\CV computer\\.gradle\\daemon\\8.7\\com.example.saveher.app-main-7:\\layout\\activity_add_contact.xml"
+    },
+    {
+        "merged": "C:\\Users\\CV computer\\.gradle\\daemon\\8.7\\com.example.saveher.app-merged_res-5:\\drawable_circle_background.xml.flat",
+        "source": "C:\\Users\\CV computer\\.gradle\\daemon\\8.7\\com.example.saveher.app-main-7:\\drawable\\circle_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\CV computer\\.gradle\\daemon\\8.7\\com.example.saveher.app-merged_res-5:\\drawable_bg_button_rounded.xml.flat",
+        "source": "C:\\Users\\CV computer\\.gradle\\daemon\\8.7\\com.example.saveher.app-main-7:\\drawable\\bg_button_rounded.xml"
+    },
+    {
+        "merged": "com.example.saveher.app-merged_res-5:/layout_activity_login.xml.flat",
+        "source": "com.example.saveher.app-main-7:/layout/activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\CV computer\\.gradle\\daemon\\8.7\\com.example.saveher.app-merged_res-5:\\drawable_bg_gradient_pink.xml.flat",
+        "source": "C:\\Users\\CV computer\\.gradle\\daemon\\8.7\\com.example.saveher.app-main-7:\\drawable\\bg_gradient_pink.xml"
+    },
+    {
+        "merged": "C:\\Users\\CV computer\\.gradle\\daemon\\8.7\\com.example.saveher.app-merged_res-5:\\drawable_bg_panic_button.xml.flat",
+        "source": "C:\\Users\\CV computer\\.gradle\\daemon\\8.7\\com.example.saveher.app-main-7:\\drawable\\bg_panic_button.xml"
+    },
+    {
+        "merged": "com.example.saveher.app-merged_res-5:/layout_activity_forgot_password.xml.flat",
+        "source": "com.example.saveher.app-main-7:/layout/activity_forgot_password.xml"
+    },
+    {
+        "merged": "C:\\Users\\CV computer\\.gradle\\daemon\\8.7\\com.example.saveher.app-merged_res-5:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\CV computer\\.gradle\\daemon\\8.7\\com.example.saveher.app-main-7:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\CV computer\\.gradle\\daemon\\8.7\\com.example.saveher.app-merged_res-5:\\layout_activity_register.xml.flat",
+        "source": "C:\\Users\\CV computer\\.gradle\\daemon\\8.7\\com.example.saveher.app-main-7:\\layout\\activity_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\CV computer\\.gradle\\daemon\\8.7\\com.example.saveher.app-merged_res-5:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\CV computer\\.gradle\\daemon\\8.7\\com.example.saveher.app-main-7:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\CV computer\\.gradle\\daemon\\8.7\\com.example.saveher.app-merged_res-5:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\CV computer\\.gradle\\daemon\\8.7\\com.example.saveher.app-main-7:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\CV computer\\.gradle\\daemon\\8.7\\com.example.saveher.app-merged_res-5:\\drawable_ic_launcher.xml.flat",
+        "source": "C:\\Users\\CV computer\\.gradle\\daemon\\8.7\\com.example.saveher.app-main-7:\\drawable\\ic_launcher.xml"
+    }
+]

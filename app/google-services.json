@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "620759390942",
+    "project_id": "save-her-b07be",
+    "storage_bucket": "save-her-b07be.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:620759390942:android:958ade1ca13d94d94e804f",
+        "android_client_info": {
+          "package_name": "com.example.saveher"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBXXeAVCJ0fXpL9kVEYA4iO2fBY1uB3MiI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

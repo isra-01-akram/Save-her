@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">620759390942</string>
+    <string name="google_api_key" translatable="false">AIzaSyBXXeAVCJ0fXpL9kVEYA4iO2fBY1uB3MiI</string>
+    <string name="google_app_id" translatable="false">1:620759390942:android:958ade1ca13d94d94e804f</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyBXXeAVCJ0fXpL9kVEYA4iO2fBY1uB3MiI</string>
+    <string name="google_storage_bucket" translatable="false">save-her-b07be.firebasestorage.app</string>
+    <string name="project_id" translatable="false">save-her-b07be</string>
+</resources>

@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Save Her</string>
+    <string name="welcome_message">Welcome to Save Her</string>
+    <string name="btn_login">Login</string>
+    <string name="btn_register">Register</string>
+    <string name="hint_email">Email Address</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_phone">Emergency Phone Number</string>
+    <string name="hint_name">Your Name</string>
+    <string name="panic_button_text">HELP ME!</string>
+    <string name="register_prompt">Don\'t have an account? Register</string>
+    <string name="login_prompt">Already have an account? Login</string>
+    <string name="service_started">Security Service Started</string>
+    <string name="service_stopped">Security Service Stopped</string>
+</resources>
